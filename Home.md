@@ -1,4 +1,5 @@
 Welcome to the SLAM-SoftDes-Final-Project wiki!
+# Describe what the code does
 
 # How the code works
 
