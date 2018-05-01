@@ -1,1 +1,35 @@
-# Setup
+# Prerequisites
+* [Python3](https://stackoverflow.com/questions/42662104/how-to-install-pip-for-python-3-6-on-ubuntu-16-10)
+* [ROS kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) (tested on kinetic 1.12.13, Ubuntu 16.04)
+* [Turtlebot Packages](http://wiki.ros.org/turtlebot_stage) (instructions are for indigo, need to be altered a bit for kinetic distro)
+* [Catkin](http://wiki.ros.org/catkin#Installing_catkin)
+
+# Installation
+To install ROS Turtlebot Packages in Kinetic use ([reference](http://wiki.ros.org/turtlebot_stage))
+```
+sudo apt-get install ros-kinetic-turtlebot ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-interactions 
+ros-kinetic-turtlebot-simulator ros-kinetic-kobuki-ftdi ros-kinetic-ar-track-alvar-msgs
+```
+To install catkin use ([reference](http://wiki.ros.org/catkin#Installing_catkin))
+```
+sudo apt-get install ros-kinetic-catkin
+```
+To setup a catkin workspace use: ([reference](http://wiki.ros.org/catkin/Tutorials/create_a_workspace))
+
+**Note: Make sure your catkin workspace is at ~/catkin_ws otherwise the code may not work properly**
+```
+source /opt/ros/kinetic/setup.bash
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/
+catkin_make
+source devel/setup.bash
+```
+Clone our repo into a file location of your choice (instructions save it to downloads folder)
+```
+
+git clone https://github.com/AmyPhung/SLAM-SoftDes-Final-Project.git
+```
+Move the nav_turtle folder into your new catkin workspace
+```
+mv -r nav_turtle
+```
