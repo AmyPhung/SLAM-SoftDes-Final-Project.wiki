@@ -11,6 +11,10 @@ To install ROS Turtlebot Packages in Kinetic use ([reference](http://wiki.ros.or
 sudo apt-get install ros-kinetic-turtlebot ros-kinetic-turtlebot-apps ros-kinetic-turtlebot-interactions 
 ros-kinetic-turtlebot-simulator ros-kinetic-kobuki-ftdi ros-kinetic-ar-track-alvar-msgs
 ```
+To install Pillow
+```
+pip install Pillow
+```
 To install catkin use ([reference](http://wiki.ros.org/catkin#Installing_catkin))
 ```
 sudo apt-get install ros-kinetic-catkin
@@ -27,15 +31,17 @@ source devel/setup.bash
 ```
 Clone our repo into a file location of your choice (instructions save it to downloads folder)
 ```
-
+cd ~/Downloads
 git clone https://github.com/AmyPhung/SLAM-SoftDes-Final-Project.git
 ```
 Move the nav_turtle folder into your new catkin workspace
 ```
-mv -r nav_turtle
+cd ~/Downloads/SLAM-SoftDes-Final-Project
+mv -r nav_turtle ~/catkin_ws/src/nav_turtle
 ```
-
-To install Pillow
+Catkin make package
 ```
-pip install Pillow
+cd ~/catkin_ws
+catkin_make
 ```
+If there are a lot of errors with other unused packages, you can use `catkin_make -DCATKIN_WHITELIST_PACKAGES="nav_turtle"` to only catkin_make this package. To reset this, use the command `catkin_make -DCATKIN_WHITELIST_PACKAGES=""`
