@@ -41,7 +41,7 @@ Source the ```~/.bashrc``` when finish:
 source ~/.bashrc
 ```
 
-------------------The following instructions should all be done on the robot machine.-------------------------
+------------------The following instructions should all be done on the robot machine.------------------------
 On the robot machine, navigate to the ```/catkin_ws/src``` folder and clone ```turtlebot_apps``` and ```openni_camera``` for running the turtlebot and connecting to the Kinnect.
 
 ```
