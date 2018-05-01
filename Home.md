@@ -9,7 +9,7 @@ We start with making a dictionary containing all of the points that are 'obstacl
 ## Converting the Path to Velocities
 
 ## Publishing the Velocities in ROS
-First we initiate a ROS publisher that will publish the velocities to the topic that handles velocity. Then we have a loop that runs through each of the velocities in the given list. If the index is odd, then the element is a linear velocity and is handled as such. If it is even, the element is an angular velocity and is handled as such.
+First we initiate a ROS publisher that will publish the velocities to the topic that handles velocity. Then we have a loop that runs through each of the velocities in the given list. If the index is odd, then the element is a linear velocity and is handled as such. If it is even, the element is an angular velocity and is handled as such. Since the Turtlebot naturally stops after a certain amount of time has passed since the last publish. As such, the velocity has to be continuously published.
 # Background
 
 ## ROS Navigation Packages
