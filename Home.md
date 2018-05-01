@@ -6,6 +6,10 @@ Welcome to the SLAM-SoftDes-Final-Project wiki!
 ## A* algorithm
 We start with making a dictionary containing all of the points that are 'obstacles', or the pixels that are black or grey in the image. Then, starting at the initial pixel that the robot is at, we look at the four adjacent pixels. For each one that is available, we add it to a dictionary of open spots and calculate the G value, (the cost to get to that spot), the h value (the euclidean distance estimated to get to the goal), and the f value (the sum of the g and h values). From there, we select the pixel with the lowest F value to search next. If many F values are the same, we prioritize pixels that were recently checked. We add the pixel we just checked to the closed list of pixels that aren't allowed. Then we repeat this process until we arrive at the goal. To get the path, we simply back track, following the pixels with the lowest cost values.
 
+## Converting the Path to Velocities
+
+## Publishing the Velocities in ROS
+First we initiate a ROS publisher that will publish the velocities to the topic that handles velocity. Then we have a loop that runs through each of the velocities in the given list. If the index is odd, then the element is a linear velocity and is handled as such. If it is even, the element is an angular velocity and is handled as such.
 # Background
 
 ## ROS Navigation Packages
