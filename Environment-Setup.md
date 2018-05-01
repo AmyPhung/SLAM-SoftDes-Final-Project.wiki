@@ -34,3 +34,8 @@ Move the nav_turtle folder into your new catkin workspace
 ```
 mv -r nav_turtle
 ```
+
+To install Pillow:
+```
+pip install Pillow
+```
