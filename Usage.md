@@ -29,7 +29,7 @@ Source the ```~/.bashrc``` when finish:
 source ~/.bashrc
 ```
 
-On the work station, add the following lines to the ```~/.bashrc```` file:
+On the work station, add the following lines to the ```~/.bashrc``` file:
 ```
 #The IP address for the Master node
 export ROS_MASTER_URI=http://TURTLEBOT_IP:11311
