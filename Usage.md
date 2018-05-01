@@ -23,13 +23,26 @@ Type yes when asked for permission and enter the password. On the robot machine,
 export ROS_MASTER_URI=http://localhost:11311
 #The IP address for the Master node
 export ROS_HOSTNAME=TURTLEBOT_IP
-
+```
+Source the ```~/.bashrc``` when finish:
+```
+source ~/.bashrc
 ```
 
 On the work station, add the following lines to the ```~/.bashrc```` file:
+```
+#The IP address for the Master node
+export ROS_MASTER_URI=http://TURTLEBOT_IP:11311
+#The IP address for your device/host IP address
+export ROS_HOSTNAME=WORK_STATION_IP
+```
+Source the ```~/.bashrc``` when finish:
+```
+source ~/.bashrc
+```
 
-
-Navigate to your ```/catkin_ws/src``` folder, clone ```turtlebot_apps``` and ```openni_camera``` for running the turtlebot and connecting to the Kinnect.
+------------------The following instructions should all be done on the robot machine.-------------------------
+On the robot machine, navigate to the ```/catkin_ws/src``` folder and clone ```turtlebot_apps``` and ```openni_camera``` for running the turtlebot and connecting to the Kinnect.
 
 ```
 git clone https://github.com/turtlebot/turtlebot_apps.git
@@ -54,6 +67,7 @@ sudo apt-get install ros-kinetic-slam-gmapping
 roslaunch turtlebot_navigation gmapping_demo.launch
 ```
 
+------------------The following instructions should all be done on the work station.-------------------------
 Drive the robot with the following command:
 ```
 roslaunch turtlebot_teleop keyboard_teleop.launch
