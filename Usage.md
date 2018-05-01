@@ -2,7 +2,7 @@
 # To run robot and simulation
 # To run turtlebot and build map only
 
-To run the turtlebot, you need a computer connecting the turtlebot (the robot machine) and a computer for keyboard teleop (the work station). The keyboard teleop requires you to ```ssh`` to the robot machine on the work station computer.
+To run the turtlebot, you need a computer connecting the turtlebot (the robot machine) and a computer for keyboard teleop (the work station). The keyboard teleop requires you to ```ssh``` to the robot machine on the work station computer.
 
 First, on the robot machine, install openssh server:
 
