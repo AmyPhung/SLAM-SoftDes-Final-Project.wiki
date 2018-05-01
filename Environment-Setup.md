@@ -3,6 +3,7 @@
 * [ROS kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) (tested on kinetic 1.12.13, Ubuntu 16.04)
 * [Turtlebot Packages](http://wiki.ros.org/turtlebot_stage) (instructions are for indigo, need to be altered a bit for kinetic distro)
 * [Catkin](http://wiki.ros.org/catkin#Installing_catkin)
+* [Pillow](https://pillow.readthedocs.io/en/5.0.0/installation.html)
 
 # Installation
 To install ROS Turtlebot Packages in Kinetic use ([reference](http://wiki.ros.org/turtlebot_stage))
