@@ -1,8 +1,35 @@
 # To run simulation
 # To run robot and simulation
-# To run turtlebot and build a map only
+# To run turtlebot and build map only
 
-Navigate to your ```/catkin_ws/src```, clone ```turtlebot_apps``` and ```openni_camera``` for running the turtlebot and connecting to the Kinnect.
+To run the turtlebot, you need a computer connecting the turtlebot (the robot machine) and a computer for keyboard teleop (the work station). The keyboard teleop requires you to ```ssh`` to the robot machine on the work station computer.
+
+First, on the robot machine, install openssh server:
+
+```
+sudo apt-get install openssh-server
+```
+
+On your workstation PC, try to connect to the turtlebot by typing the following command:
+
+ssh name_of_turtlebot_PC@TURTLEBOT_IP
+
+You can check the ip address by typing ```ifconfig``` in the terminal.
+
+Type yes when asked for permission and enter the password. On the robot machine, add the following lines to the ```~/.bashrc``` file:
+
+```
+#The localhost IP address = IP address for the Master node
+export ROS_MASTER_URI=http://localhost:11311
+#The IP address for the Master node
+export ROS_HOSTNAME=TURTLEBOT_IP
+
+```
+
+On the work station, add the following lines to the ```~/.bashrc```` file:
+
+
+Navigate to your ```/catkin_ws/src``` folder, clone ```turtlebot_apps``` and ```openni_camera``` for running the turtlebot and connecting to the Kinnect.
 
 ```
 git clone https://github.com/turtlebot/turtlebot_apps.git
@@ -36,6 +63,6 @@ When finish, save the map data with the following command:
 ```
 rosrun map_server map_saver -f /folder/of/your/own/choosing
 ```
-
+The previous command will generate a ```.pgm``` file and a ```.yaml``` file with the name you specified in the map_server command. 
 
 # How to change maps
