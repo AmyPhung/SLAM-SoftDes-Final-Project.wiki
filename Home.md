@@ -1,8 +1,8 @@
 Welcome to the SLAM-SoftDes-Final-Project wiki!
 # Describe what the code does
 
-[[https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/tree/master/docs/ArchDiagram.jpg|alt=octocat]]
-![Architecture Diagram]()
+[[|alt=octocat]]
+![Architecture Diagram](https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/blob/master/docs/ArchDiagram.jpg)
 
 # How the code works
 
