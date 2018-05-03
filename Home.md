@@ -1,6 +1,9 @@
 Welcome to the SLAM-SoftDes-Final-Project wiki!
 # Describe what the code does
 
+
+![Architecture Diagram](ArchDiagram.jpg)
+
 # How the code works
 
 ## A* algorithm
