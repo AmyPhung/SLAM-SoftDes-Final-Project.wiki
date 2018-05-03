@@ -4,7 +4,7 @@
 After collecting LIDAR data using a Turtlebot, and creating a map file from this data using the pre-built ROS Package gmapping, our package finds the optimal path between two points on the map and publishes commands to control a Turtlebot in real life and in simulation.
 
 ### Architecture Diagram
-![Architecture Diagram](https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/blob/master/docs/ArchDiagram.png)
+![Architecture Diagram](https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/blob/master/docs/img/ArchDiagram.png)
 
 # How the code works
 
