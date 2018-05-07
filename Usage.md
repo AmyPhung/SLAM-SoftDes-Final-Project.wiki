@@ -1,3 +1,5 @@
+Make sure that you have your environment set up. [Environment Setup](https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/wiki/Environment-Setup)
+If you run into errors, look at the [Troubleshooting Page](https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/wiki/Troubleshooting)
 # To run simulation
 First, export the correct map with the following commands:
 ```
