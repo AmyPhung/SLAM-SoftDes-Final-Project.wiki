@@ -1,5 +1,20 @@
 # To run simulation
-# To run robot and simulation
+First, export the correct map with the following commands:
+```
+export NAV_TURTLE_MAP_FILE=~/catkin_ws/src/nav_turtle/maps/cc3.yaml
+export NAV_TURTLE_WORLD_FILE=~/catkin_ws/src/nav_turtle/maps/stage/cc3.world
+```
+Then run the following to boot up the simulation:
+```
+roslaunch nav_turtle nav_turtle_sim.launch initial_pose_x:=8.0 initial_pose_y:=-5.5
+```
+# To run robot
+To run the robot, navigate to the folder that contains the file 'PublishingVelocites.py'
+Then run the following command to get the robot to move:
+```
+python2 PublishingVelocities.py
+```
+
 # To run turtlebot and build map only
 
 To run the turtlebot, you need a computer connecting the turtlebot (the robot machine) and a computer for keyboard teleop (the work station). The keyboard teleop requires you to ```ssh``` to the robot machine on the work station computer.
