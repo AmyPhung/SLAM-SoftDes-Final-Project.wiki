@@ -1,4 +1,4 @@
-Make sure that you have your [Environment Setup](https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/wiki/Environment-Setup)
+Make sure that you have completed all the steps outlined on the page [Environment Setup](https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/wiki/Environment-Setup)
 
 If you run into errors, look at the [Troubleshooting Page](https://github.com/AmyPhung/SLAM-SoftDes-Final-Project/wiki/Troubleshooting)
 # To run simulation
