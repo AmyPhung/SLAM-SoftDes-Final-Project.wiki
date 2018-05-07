@@ -20,5 +20,5 @@ We transformed this list of pixels into a series of velocity vectors by connecti
 ### Publishing the Velocities in ROS
 First we initiate a ROS publisher that will publish the velocities to the topic that handles velocity. Then we have a loop that runs through each of the velocities in the given list. If the index is odd, then the element is a linear velocity and is handled as such. If it is even, the element is an angular velocity and is handled as such. Since the Turtlebot naturally stops after a certain amount of time has passed since the last publish. As such, the velocity has to be continuously published.
 
-## Stage simulation - using real robot
-Talk about how to transitioned the path into a simulation that gives the robot commands to follow the path.
+### Stage simulation and Using Real Robot
+To run the robot in simulation, we created a package based on [turtlebot_stage](http://wiki.ros.org/turtlebot_stage?distro=kinetic) which uses the simulation/visualization software [RVIZ](http://wiki.ros.org/rviz). Based on where the user clicks on the map, commands will be generated for the robot and published to the ROS topic /cmd_vel_mux/input_navi. To run the robot in real life, we used the package [turtlebot_bringup](http://wiki.ros.org/turtlebot_bringup) which set up most of the low-level controls for the robot.
