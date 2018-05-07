@@ -97,5 +97,7 @@ The previous command will generate a ```.pgm``` file and a ```.yaml``` file with
 # How to change map
 If you want to change maps, you have to export the map and world files.
 To do this you have to run the following command with {fileLocation} replaced with the file location of the map and world files. {fileLocation_map} should be a yaml file, while {fileLocation_world} should be a world file.
+```
 export NAV_TURTLE_MAP_FILE={fileLocation_map}
 export NAV_TURTLE_WORLD_FILE={fileLocation_world}
+```
